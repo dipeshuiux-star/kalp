@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg">
+    <title>Kalp Design Studio - Monochrome Black</title>
+    <defs>
+        <style>
+            @import url('https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&amp;display=swap');
+            .wordmark-primary { font-family: 'Kalam', cursive; font-size: 28px; font-weight: 700; }
+            .wordmark-secondary { font-family: 'Kalam', cursive; font-size: 20px; font-weight: 400; }
+        </style>
+    </defs>
+    
+    <!-- Golden Ratio Spiral Icon - Monochrome -->
+    <g transform="translate(150, 70)">
+        <path d="M-45,-25 Q-35,-35 -25,-25 Q-15,-15 -20,0 Q-25,10 -40,5 Q-50,0 -45,-25 Z" 
+              fill="#1A1A1A"/>
+        <path d="M-25,-15 Q-10,-30 15,-25 Q40,-20 45,5 Q50,30 30,45 Q10,60 -15,50 Q-35,40 -40,20 Q-42,5 -30,-5 Q-20,-12 -8,-8 Q5,-5 8,8 Q10,18 2,22 Q-5,26 -10,20" 
+              fill="none" stroke="#1A1A1A" stroke-width="8" stroke-linecap="round"/>
+    </g>
+    
+    <!-- Wordmark -->
+    <text x="150" y="145" text-anchor="middle" class="wordmark-primary" fill="#1A1A1A">Kalp Design</text>
+    <text x="150" y="175" text-anchor="middle" class="wordmark-secondary" fill="#1A1A1A">Studio</text>
+</svg>
+
+

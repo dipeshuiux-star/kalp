@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalp Design Studio - Access Links</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+        h1 { color: #2F2A25; }
+        h2 { color: #E67E22; margin-top: 30px; }
+        .link {
+            display: block;
+            padding: 15px;
+            background: #F2C94C;
+            color: #2F2A25;
+            text-decoration: none;
+            border-radius: 5px;
+            margin: 10px 0;
+            font-weight: 600;
+            word-break: break-all;
+        }
+        .link:hover {
+            background: #E67E22;
+            color: white;
+        }
+        code {
+            background: #f0f0f0;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Monaco', monospace;
+        }
+        .status {
+            padding: 10px;
+            background: #d4edda;
+            border-left: 4px solid #28a745;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>🌐 Kalp Design Studio - Access Links</h1>
+        
+        <div class="status">
+            ✅ Server is running on port 8080
+        </div>
+
+        <h2>📱 Access from Same WiFi Network</h2>
+        <a href="http://192.168.114.132:8080" class="link" target="_blank">
+            http://192.168.114.132:8080
+        </a>
+        <p>Use this link on any device connected to the same WiFi network.</p>
+
+        <h2>💻 Access from This Computer</h2>
+        <a href="http://localhost:8080" class="link" target="_blank">
+            http://localhost:8080
+        </a>
+
+        <h2>🌍 Create Public Link (Accessible from Anywhere)</h2>
+        <p>To create a public URL that works from anywhere:</p>
+        <ol>
+            <li>Install Node.js from <a href="https://nodejs.org/" target="_blank">nodejs.org</a></li>
+            <li>Open Terminal and run:
+                <br><code>npx localtunnel --port 8080</code>
+            </li>
+            <li>Copy the generated URL (e.g., <code>https://xxxxx.loca.lt</code>)</li>
+            <li>Share that URL with anyone!</li>
+        </ol>
+
+        <h2>📋 Quick Commands</h2>
+        <p><strong>Start Server:</strong> <code>./start-server.sh</code></p>
+        <p><strong>Stop Server:</strong> <code>./stop-server.sh</code></p>
+        <p><strong>Check Status:</strong> <code>lsof -ti:8080</code></p>
+    </div>
+</body>
+</html>
+

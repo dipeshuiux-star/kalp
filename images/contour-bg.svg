@@ -1,0 +1,27 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="contourPattern" x="0" y="0" width="200" height="200" patternUnits="userSpaceOnUse">
+      <!-- Contour lines - wavy topographic pattern -->
+      <path d="M 0 100 Q 25 80 50 100 T 100 100 T 150 100 T 200 100" 
+            fill="none" stroke="#F2C94C" stroke-width="1.5" opacity="0.15"/>
+      <path d="M 0 120 Q 25 100 50 120 T 100 120 T 150 120 T 200 120" 
+            fill="none" stroke="#F2C94C" stroke-width="1.5" opacity="0.12"/>
+      <path d="M 0 140 Q 25 120 50 140 T 100 140 T 150 140 T 200 140" 
+            fill="none" stroke="#F2C94C" stroke-width="1.5" opacity="0.1"/>
+      <path d="M 0 80 Q 25 60 50 80 T 100 80 T 150 80 T 200 80" 
+            fill="none" stroke="#E67E22" stroke-width="1.5" opacity="0.12"/>
+      <path d="M 0 60 Q 25 40 50 60 T 100 60 T 150 60 T 200 60" 
+            fill="none" stroke="#E67E22" stroke-width="1.5" opacity="0.1"/>
+      
+      <!-- Vertical contour lines -->
+      <path d="M 50 0 Q 50 25 50 50 T 50 100 T 50 150 T 50 200" 
+            fill="none" stroke="#F2C94C" stroke-width="1" opacity="0.08"/>
+      <path d="M 100 0 Q 100 25 100 50 T 100 100 T 100 150 T 100 200" 
+            fill="none" stroke="#E67E22" stroke-width="1" opacity="0.08"/>
+      <path d="M 150 0 Q 150 25 150 50 T 150 100 T 150 150 T 150 200" 
+            fill="none" stroke="#F2C94C" stroke-width="1" opacity="0.08"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="800" fill="url(#contourPattern)"/>
+</svg>
+

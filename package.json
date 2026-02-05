@@ -1,0 +1,21 @@
+{
+  "name": "kalp-design-studio",
+  "version": "1.0.0",
+  "description": "Kalp Design Studio - Handcrafted Art & Craft from Madhya Pradesh",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "build": "echo 'Static site - no build needed'",
+    "dev": "python3 -m http.server 8080"
+  },
+  "keywords": [
+    "craft",
+    "handmade",
+    "indian-crafts",
+    "workshops"
+  ],
+  "author": "Kalp Design Studio",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {}
+}

@@ -1,0 +1,427 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Kalp Design Studio — Brand Logo System
+  Production-Ready SVG Vector File
+  Editable in Figma / Adobe Illustrator
+  
+  Color Palette:
+  - Primary Yellow: #FFD93D (IDEO-like)
+  - Secondary Orange: #FF8C42
+  - Accent Red: #E94F37
+  - Accent Pink: #F7A9A8
+  - Black: #1A1A1A
+  - White: #FFFFFF
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1800" width="1200" height="1800">
+  
+  <defs>
+    <!-- =========================================== -->
+    <!-- Golden Ratio Spiral Icon - Classic         -->
+    <!-- Fibonacci Square Construction               -->
+    <!-- Rotated 90° counter-clockwise              -->
+    <!-- =========================================== -->
+    <g id="spiral-icon">
+      <!-- 
+        Classic Golden Ratio Spiral Construction:
+        Fibonacci sequence squares: 1, 1, 2, 3, 5, 8, 13, 21, 34, 55
+        Each square contains a quarter-circle arc
+        Spiral starts top-left, curves clockwise inward
+        Then rotated 90° counter-clockwise for final orientation
+      -->
+      <g transform="rotate(-90)">
+        <!-- 
+          Starting position: top-left of largest square (55x55)
+          Arc 1: Quarter circle from top-left to bottom-right of 55x55 square
+          Radius: 55, starts at (0, 0), ends at (55, 55)
+        -->
+        <path d="M 0 0 
+                 A 55 55 0 0 1 55 55" 
+              fill="none" 
+              stroke="currentColor" 
+              stroke-width="12"
+              stroke-linecap="round"/>
+        
+        <!-- 
+          Arc 2: Next square (34x34) positioned below
+          Radius: 34, starts at (55, 55), ends at (55, 21)
+        -->
+        <path d="M 55 55 
+                 A 34 34 0 0 1 55 21" 
+              fill="none" 
+              stroke="currentColor" 
+              stroke-width="9.5"
+              stroke-linecap="round"/>
+        
+        <!-- 
+          Arc 3: Next square (21x21) positioned to the left
+          Radius: 21, starts at (55, 21), ends at (34, 21)
+        -->
+        <path d="M 55 21 
+                 A 21 21 0 0 1 34 21" 
+              fill="none" 
+              stroke="currentColor" 
+              stroke-width="7.5"
+              stroke-linecap="round"/>
+        
+        <!-- 
+          Arc 4: Next square (13x13) positioned above
+          Radius: 13, starts at (34, 21), ends at (34, 8)
+        -->
+        <path d="M 34 21 
+                 A 13 13 0 0 1 34 8" 
+              fill="none" 
+              stroke="currentColor" 
+              stroke-width="6"
+              stroke-linecap="round"/>
+        
+        <!-- 
+          Arc 5: Next square (8x8) positioned to the right
+          Radius: 8, starts at (34, 8), ends at (42, 8)
+        -->
+        <path d="M 34 8 
+                 A 8 8 0 0 1 42 8" 
+              fill="none" 
+              stroke="currentColor" 
+              stroke-width="4.5"
+              stroke-linecap="round"/>
+        
+        <!-- 
+          Arc 6: Next square (5x5) positioned below
+          Radius: 5, starts at (42, 8), ends at (42, 13)
+        -->
+        <path d="M 42 8 
+                 A 5 5 0 0 1 42 13" 
+              fill="none" 
+              stroke="currentColor" 
+              stroke-width="3.5"
+              stroke-linecap="round"/>
+        
+        <!-- 
+          Arc 7: Next square (3x3) positioned to the left
+          Radius: 3, starts at (42, 13), ends at (39, 13)
+        -->
+        <path d="M 42 13 
+                 A 3 3 0 0 1 39 13" 
+              fill="none" 
+              stroke="currentColor" 
+              stroke-width="2.5"
+              stroke-linecap="round"/>
+        
+        <!-- 
+          Arc 8: Final square (2x2) positioned above
+          Radius: 2, starts at (39, 13), ends at (39, 11) - THINNEST
+        -->
+        <path d="M 39 13 
+                 A 2 2 0 0 1 39 11" 
+              fill="none" 
+              stroke="currentColor" 
+              stroke-width="1.5"
+              stroke-linecap="round"/>
+      </g>
+      
+      <!-- Subtle radiating dots - refined placement for rotated spiral -->
+      <circle cx="60" cy="50" r="2" fill="currentColor" opacity="0.45"/>
+      <circle cx="50" cy="65" r="1.7" fill="currentColor" opacity="0.38"/>
+      <circle cx="32" cy="72" r="1.5" fill="currentColor" opacity="0.32"/>
+      <circle cx="10" cy="72" r="1.7" fill="currentColor" opacity="0.38"/>
+      <circle cx="-12" cy="65" r="2" fill="currentColor" opacity="0.45"/>
+      <circle cx="-35" cy="50" r="1.7" fill="currentColor" opacity="0.38"/>
+      <circle cx="-52" cy="28" r="1.5" fill="currentColor" opacity="0.32"/>
+      <circle cx="-60" cy="2" r="1.7" fill="currentColor" opacity="0.38"/>
+      <circle cx="-58" cy="-25" r="2" fill="currentColor" opacity="0.45"/>
+      <circle cx="-45" cy="-48" r="1.7" fill="currentColor" opacity="0.38"/>
+      <circle cx="-22" cy="-62" r="1.5" fill="currentColor" opacity="0.32"/>
+      <circle cx="5" cy="-65" r="1.7" fill="currentColor" opacity="0.38"/>
+    </g>
+
+    <!-- =========================================== -->
+    <!-- Wordmark "Kalp" - Clean Professional Style -->
+    <!-- =========================================== -->
+    <g id="wordmark-kalp">
+      <!-- K - Clean geometric construction -->
+      <path d="M 0 0 L 0 44 M 0 22 L 24 0 M 0 22 L 24 44" 
+            fill="none" 
+            stroke="currentColor" 
+            stroke-width="5"
+            stroke-linecap="round"
+            stroke-linejoin="round"/>
+      
+      <!-- a - Lowercase modern -->
+      <path d="M 56 18 C 44 18 38 26 38 32 C 38 40 46 46 56 46 C 62 46 66 42 66 42 L 66 18 C 66 18 66 46 66 46" 
+            fill="none" 
+            stroke="currentColor" 
+            stroke-width="5"
+            stroke-linecap="round"
+            stroke-linejoin="round"/>
+      
+      <!-- l - Clean vertical -->
+      <path d="M 84 0 L 84 46" 
+            fill="none" 
+            stroke="currentColor" 
+            stroke-width="5"
+            stroke-linecap="round"/>
+      
+      <!-- p - Lowercase with descender -->
+      <path d="M 102 18 L 102 60 M 102 32 C 102 22 110 18 118 18 C 128 18 134 26 134 32 C 134 40 128 46 118 46 C 110 46 102 42 102 32" 
+            fill="none" 
+            stroke="currentColor" 
+            stroke-width="5"
+            stroke-linecap="round"
+            stroke-linejoin="round"/>
+    </g>
+
+    <!-- =========================================== -->
+    <!-- Wordmark "Design Studio" - Professional    -->
+    <!-- =========================================== -->
+    <g id="wordmark-design-studio">
+      <!-- D -->
+      <path d="M 0 0 L 0 28 L 8 28 C 18 28 24 22 24 14 C 24 6 18 0 8 0 L 0 0" 
+            fill="none" 
+            stroke="currentColor" 
+            stroke-width="3"
+            stroke-linecap="round"
+            stroke-linejoin="round"/>
+      
+      <!-- e -->
+      <path d="M 34 18 L 50 18 C 50 12 46 8 42 8 C 36 8 32 14 32 20 C 32 26 36 30 44 30 C 48 30 50 28 50 28" 
+            fill="none" 
+            stroke="currentColor" 
+            stroke-width="3"
+            stroke-linecap="round"
+            stroke-linejoin="round"/>
+      
+      <!-- s -->
+      <path d="M 70 10 C 66 8 60 8 58 12 C 56 16 62 18 66 20 C 70 22 72 24 70 28 C 68 32 60 32 56 30" 
+            fill="none" 
+            stroke="currentColor" 
+            stroke-width="3"
+            stroke-linecap="round"
+            stroke-linejoin="round"/>
+      
+      <!-- i -->
+      <path d="M 80 10 L 80 30 M 80 2 L 80 2.1" 
+            fill="none" 
+            stroke="currentColor" 
+            stroke-width="3"
+            stroke-linecap="round"/>
+      
+      <!-- g -->
+      <path d="M 102 20 C 102 12 96 8 90 8 C 84 8 80 14 80 20 C 80 26 86 30 92 30 C 98 30 102 26 102 20 L 102 34 C 102 40 96 42 90 42" 
+            fill="none" 
+            stroke="currentColor" 
+            stroke-width="3"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            transform="translate(8, 0)"/>
+      
+      <!-- n -->
+      <path d="M 118 10 L 118 30 M 118 16 C 118 10 124 8 130 8 C 136 8 138 14 138 18 L 138 30" 
+            fill="none" 
+            stroke="currentColor" 
+            stroke-width="3"
+            stroke-linecap="round"
+            stroke-linejoin="round"/>
+      
+      <!-- Space + S -->
+      <path d="M 168 6 C 162 2 154 4 154 10 C 154 16 164 16 168 20 C 172 24 172 32 164 34 C 158 36 154 32 154 32" 
+            fill="none" 
+            stroke="currentColor" 
+            stroke-width="3"
+            stroke-linecap="round"
+            stroke-linejoin="round"/>
+      
+      <!-- t -->
+      <path d="M 186 0 L 186 30 C 186 32 190 32 192 30 M 180 10 L 194 10" 
+            fill="none" 
+            stroke="currentColor" 
+            stroke-width="3"
+            stroke-linecap="round"
+            stroke-linejoin="round"/>
+      
+      <!-- u -->
+      <path d="M 204 10 L 204 22 C 204 28 210 30 216 30 C 222 30 226 26 226 22 L 226 10" 
+            fill="none" 
+            stroke="currentColor" 
+            stroke-width="3"
+            stroke-linecap="round"
+            stroke-linejoin="round"/>
+      
+      <!-- d -->
+      <path d="M 254 20 C 254 12 248 8 242 8 C 236 8 232 14 232 20 C 232 26 238 30 244 30 C 250 30 254 26 254 20 M 254 0 L 254 30" 
+            fill="none" 
+            stroke="currentColor" 
+            stroke-width="3"
+            stroke-linecap="round"
+            stroke-linejoin="round"/>
+      
+      <!-- i -->
+      <path d="M 266 10 L 266 30 M 266 2 L 266 2.1" 
+            fill="none" 
+            stroke="currentColor" 
+            stroke-width="3"
+            stroke-linecap="round"/>
+      
+      <!-- o -->
+      <path d="M 290 20 C 290 10 282 8 278 8 C 272 8 268 14 268 20 C 268 26 274 30 280 30 C 288 30 290 24 290 20 Z" 
+            fill="none" 
+            stroke="currentColor" 
+            stroke-width="3"
+            stroke-linecap="round"
+            stroke-linejoin="round"/>
+    </g>
+    
+    <!-- =========================================== -->
+    <!-- Icon Only - Clean minimal version          -->
+    <!-- (Same Fibonacci spiral, no halo dots)      -->
+    <!-- =========================================== -->
+    <g id="spiral-icon-minimal">
+      <g transform="rotate(-90)">
+        <path d="M 0 0 A 55 55 0 0 1 55 55" 
+              fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round"/>
+        <path d="M 55 55 A 34 34 0 0 1 55 21" 
+              fill="none" stroke="currentColor" stroke-width="9.5" stroke-linecap="round"/>
+        <path d="M 55 21 A 21 21 0 0 1 34 21" 
+              fill="none" stroke="currentColor" stroke-width="7.5" stroke-linecap="round"/>
+        <path d="M 34 21 A 13 13 0 0 1 34 8" 
+              fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+        <path d="M 34 8 A 8 8 0 0 1 42 8" 
+              fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>
+        <path d="M 42 8 A 5 5 0 0 1 42 13" 
+              fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>
+        <path d="M 42 13 A 3 3 0 0 1 39 13" 
+              fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M 39 13 A 2 2 0 0 1 39 11" 
+              fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </g>
+    </g>
+  </defs>
+
+  <!-- ============================================ -->
+  <!-- VERSION 1: Full Color Primary Logo (Stacked) -->
+  <!-- ============================================ -->
+  <g id="version-1-full-color-primary" transform="translate(600, 200)">
+    <g transform="translate(0, 0) scale(1.8)" style="color: #FFD93D;">
+      <use href="#spiral-icon"/>
+    </g>
+    <g transform="translate(-68, 140) scale(1)" style="color: #FFD93D;">
+      <use href="#wordmark-kalp"/>
+    </g>
+    <g transform="translate(-148, 210) scale(1)" style="color: #1A1A1A;">
+      <use href="#wordmark-design-studio"/>
+    </g>
+  </g>
+
+  <!-- ============================================ -->
+  <!-- VERSION 2: Black Version (Stacked)          -->
+  <!-- ============================================ -->
+  <g id="version-2-black" transform="translate(600, 520)">
+    <g transform="translate(0, 0) scale(1.8)" style="color: #1A1A1A;">
+      <use href="#spiral-icon"/>
+    </g>
+    <g transform="translate(-68, 140) scale(1)" style="color: #1A1A1A;">
+      <use href="#wordmark-kalp"/>
+    </g>
+    <g transform="translate(-148, 210) scale(1)" style="color: #1A1A1A;">
+      <use href="#wordmark-design-studio"/>
+    </g>
+  </g>
+
+  <!-- ============================================ -->
+  <!-- VERSION 3: White Version (on dark bg)       -->
+  <!-- ============================================ -->
+  <g id="version-3-white" transform="translate(600, 860)">
+    <rect x="-220" y="-130" width="440" height="320" fill="#1A1A1A" rx="4"/>
+    <g transform="translate(0, 0) scale(1.8)" style="color: #FFFFFF;">
+      <use href="#spiral-icon"/>
+    </g>
+    <g transform="translate(-68, 140) scale(1)" style="color: #FFFFFF;">
+      <use href="#wordmark-kalp"/>
+    </g>
+    <g transform="translate(-148, 210) scale(1)" style="color: #FFFFFF;">
+      <use href="#wordmark-design-studio"/>
+    </g>
+  </g>
+
+  <!-- ============================================ -->
+  <!-- VERSION 4: Icon Only (Multiple Colors)      -->
+  <!-- ============================================ -->
+  <g id="version-4-icon-only" transform="translate(150, 1300)">
+    <g transform="translate(0, 0) scale(2)" style="color: #FFD93D;">
+      <use href="#spiral-icon-minimal"/>
+    </g>
+    <g transform="translate(180, 0) scale(2)" style="color: #FF8C42;">
+      <use href="#spiral-icon-minimal"/>
+    </g>
+    <g transform="translate(360, 0) scale(2)" style="color: #E94F37;">
+      <use href="#spiral-icon-minimal"/>
+    </g>
+    <g transform="translate(540, 0) scale(2)" style="color: #F7A9A8;">
+      <use href="#spiral-icon-minimal"/>
+    </g>
+    <g transform="translate(720, 0) scale(2)" style="color: #1A1A1A;">
+      <use href="#spiral-icon-minimal"/>
+    </g>
+  </g>
+
+  <!-- ============================================ -->
+  <!-- VERSION 5: Horizontal Layout - Full Color   -->
+  <!-- ============================================ -->
+  <g id="version-5-horizontal" transform="translate(80, 1500)">
+    <g transform="translate(70, 30) scale(1.2)" style="color: #FFD93D;">
+      <use href="#spiral-icon-minimal"/>
+    </g>
+    <g transform="translate(180, 0) scale(0.9)" style="color: #FFD93D;">
+      <use href="#wordmark-kalp"/>
+    </g>
+    <g transform="translate(180, 60) scale(0.85)" style="color: #1A1A1A;">
+      <use href="#wordmark-design-studio"/>
+    </g>
+  </g>
+
+  <!-- ============================================ -->
+  <!-- VERSION 6: Horizontal Layout - Black        -->
+  <!-- ============================================ -->
+  <g id="version-6-horizontal-black" transform="translate(600, 1500)">
+    <g transform="translate(70, 30) scale(1.2)" style="color: #1A1A1A;">
+      <use href="#spiral-icon-minimal"/>
+    </g>
+    <g transform="translate(180, 0) scale(0.9)" style="color: #1A1A1A;">
+      <use href="#wordmark-kalp"/>
+    </g>
+    <g transform="translate(180, 60) scale(0.85)" style="color: #1A1A1A;">
+      <use href="#wordmark-design-studio"/>
+    </g>
+  </g>
+
+  <!-- ============================================ -->
+  <!-- VERSION 7: Stacked - Orange/Red Accent      -->
+  <!-- ============================================ -->
+  <g id="version-7-accent" transform="translate(200, 1680)">
+    <g transform="translate(0, 0) scale(1.4)" style="color: #FF8C42;">
+      <use href="#spiral-icon-minimal"/>
+    </g>
+    <g transform="translate(-54, 110) scale(0.8)" style="color: #E94F37;">
+      <use href="#wordmark-kalp"/>
+    </g>
+    <g transform="translate(-118, 160) scale(0.8)" style="color: #1A1A1A;">
+      <use href="#wordmark-design-studio"/>
+    </g>
+  </g>
+
+  <!-- ============================================ -->
+  <!-- VERSION 8: Horizontal - White on Dark       -->
+  <!-- ============================================ -->
+  <g id="version-8-horizontal-white" transform="translate(550, 1650)">
+    <rect x="-30" y="-30" width="480" height="130" fill="#1A1A1A" rx="4"/>
+    <g transform="translate(40, 35) scale(1)" style="color: #FFFFFF;">
+      <use href="#spiral-icon-minimal"/>
+    </g>
+    <g transform="translate(140, 5) scale(0.8)" style="color: #FFFFFF;">
+      <use href="#wordmark-kalp"/>
+    </g>
+    <g transform="translate(140, 55) scale(0.72)" style="color: #FFFFFF;">
+      <use href="#wordmark-design-studio"/>
+    </g>
+  </g>
+
+</svg>

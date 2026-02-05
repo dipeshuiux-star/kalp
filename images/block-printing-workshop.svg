@@ -1,0 +1,26 @@
+<svg width="600" height="360" viewBox="0 0 600 360" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="600" height="360" fill="#F7F4EF"/>
+  
+  <!-- Workshop Scene -->
+  <rect x="50" y="200" width="500" height="100" fill="#E9E1D6" rx="5"/>
+  
+  <!-- Artisan Figure -->
+  <circle cx="200" cy="180" r="30" fill="#2F2A25"/>
+  <rect x="170" y="210" width="60" height="80" fill="#E67E22" rx="5"/>
+  
+  <!-- Block Printing Table -->
+  <rect x="300" y="220" width="200" height="60" fill="#2F2A25" rx="5"/>
+  <rect x="320" y="200" width="160" height="20" fill="#E9E1D6"/>
+  
+  <!-- Fabric -->
+  <rect x="330" y="210" width="140" height="10" fill="#F2C94C"/>
+  
+  <!-- Blocks -->
+  <rect x="350" y="180" width="30" height="20" fill="#B23A48"/>
+  <rect x="390" y="180" width="30" height="20" fill="#B23A48"/>
+  
+  <!-- Text -->
+  <text x="300" y="100" font-family="Arial" font-size="24" fill="#2F2A25" text-anchor="middle">Block Printing Workshop</text>
+</svg>
+

@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trainer Detail - Kalp Design Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Edu+AU+VIC+WA+NT+Hand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        @font-face {
+            font-family: 'Manrope';
+            src: url('manrope_font/Manrope-Regular.ttf') format('truetype');
+            font-weight: 400;
+        }
+        @font-face {
+            font-family: 'Manrope';
+            src: url('manrope_font/Manrope-Medium.ttf') format('truetype');
+            font-weight: 500;
+        }
+        @font-face {
+            font-family: 'Manrope';
+            src: url('manrope_font/Manrope-SemiBold.ttf') format('truetype');
+            font-weight: 600;
+        }
+        @font-face {
+            font-family: 'Manrope';
+            src: url('manrope_font/Manrope-Bold.ttf') format('truetype');
+            font-weight: 700;
+        }
+        
+        .trainer-detail-top {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--spacing-xxl);
+            margin-bottom: var(--spacing-xxl);
+            align-items: start;
+        }
+        
+        .trainer-detail-image {
+            position: relative;
+        }
+        
+        .trainer-detail-image img {
+            width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+        }
+        
+        .trainer-detail-info h1 {
+            margin-bottom: var(--spacing-md);
+        }
+        
+        .trainer-bio {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: var(--spacing-lg);
+        }
+        
+        .trainer-story {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--spacing-xl);
+            align-items: center;
+            margin-bottom: var(--spacing-xxl);
+            padding: var(--spacing-xl);
+            background-color: white;
+            border-radius: 8px;
+        }
+        
+        .trainer-story-image img {
+            width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+    <!-- Main Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <img src="images/logo.svg" alt="Kalp Design Studio" style="height: 40px; width: auto;">
+                    <span>Kalp Design Studio</span>
+                </a>
+                
+                <nav class="main-nav">
+                    <a href="products.html">Products</a>
+                    <a href="workshops.html">Workshops</a>
+                    <a href="about.html">About</a>
+                </nav>
+                
+                <div class="search-bar">
+                    <form>
+                        <input type="text" placeholder="Search products, workshops, trainers...">
+                        <button type="submit">Search</button>
+                    </form>
+                </div>
+                
+                <button class="mobile-menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+        
+        <nav class="mobile-menu">
+            <ul>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="workshops.html">Workshops</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <!-- Sub Navigation -->
+    <nav class="sub-nav">
+        <div class="container">
+            <ul class="sub-nav-content">
+                <li class="sub-nav-item">
+                    <a href="products.html?category=lamps">Lamps</a>
+                    <div class="sub-nav-dropdown">
+                        <a href="products.html?category=lamps&sub=table">Table Lamps</a>
+                        <a href="products.html?category=lamps&sub=floor">Floor Lamps</a>
+                        <a href="products.html?category=lamps&sub=wall">Wall Lamps</a>
+                    </div>
+                </li>
+                <li class="sub-nav-item">
+                    <a href="products.html?category=cushion-covers">Cushion Covers</a>
+                    <div class="sub-nav-dropdown">
+                        <a href="products.html?category=cushion-covers&sub=block-print">Block Print</a>
+                        <a href="products.html?category=cushion-covers&sub=embroidery">Embroidery</a>
+                        <a href="products.html?category=cushion-covers&sub=handwoven">Handwoven</a>
+                    </div>
+                </li>
+                <li class="sub-nav-item">
+                    <a href="products.html?category=rugs">Rugs</a>
+                    <div class="sub-nav-dropdown">
+                        <a href="products.html?category=rugs&sub=traditional">Traditional</a>
+                        <a href="products.html?category=rugs&sub=modern">Modern</a>
+                        <a href="products.html?category=rugs&sub=custom">Custom</a>
+                    </div>
+                </li>
+                <li class="sub-nav-item">
+                    <a href="workshops.html">Workshops</a>
+                    <div class="sub-nav-dropdown">
+                        <a href="workshops.html?type=block-printing">Block Printing</a>
+                        <a href="workshops.html?type=embroidery">Embroidery</a>
+                        <a href="workshops.html?type=weaving">Weaving</a>
+                    </div>
+                </li>
+                <li class="sub-nav-item">
+                    <a href="trainers.html">Trainers</a>
+                    <div class="sub-nav-dropdown">
+                        <a href="trainers.html?specialty=block-printing">Block Printing Experts</a>
+                        <a href="trainers.html?specialty=embroidery">Embroidery Masters</a>
+                        <a href="trainers.html?specialty=weaving">Weaving Artisans</a>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    
+    <!-- Trainer Detail Top Section -->
+    <section class="section contour-bg">
+        <div class="container">
+            <div class="trainer-detail-top">
+                <div class="trainer-detail-info">
+                    <h1>Rajesh Kumar</h1>
+                    <p class="trainer-bio">
+                        Rajesh Kumar is a master block printing artisan with over 30 years of experience in the craft. Born into a family of block printers in Bhopal, Madhya Pradesh, he learned the art from his father and grandfather, continuing a tradition that spans generations.
+                    </p>
+                    <p class="trainer-bio">
+                        Rajesh specializes in traditional Bagh and Bagru printing techniques, known for their intricate geometric and floral patterns. His work has been featured in numerous exhibitions and he has trained hundreds of students, both in India and internationally.
+                    </p>
+                    <p class="trainer-bio">
+                        Beyond his technical expertise, Rajesh is passionate about preserving traditional craft knowledge and making it accessible to new generations. His workshops are known for their warmth, patience, and deep cultural insights.
+                    </p>
+                </div>
+                
+                <div class="trainer-detail-image contour-bg">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&h=600&fit=crop" alt="Rajesh Kumar">
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Workshops by This Trainer Section -->
+    <section class="section" style="background-color: white;">
+        <div class="container">
+            <h2 class="section-title">Workshops by This Trainer</h2>
+            <div class="grid grid-2">
+                <div class="workshop-card">
+                    <div class="workshop-card-image">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=360&fit=crop" alt="Block Printing Workshop">
+                        <button class="workshop-card-like" aria-label="Like workshop">♡</button>
+                    </div>
+                    <div class="workshop-card-content">
+                        <h3 class="workshop-card-title">Block Printing Masterclass</h3>
+                        <p class="workshop-card-description">Learn the ancient art of block printing from master craftsman Rajesh Kumar.</p>
+                        <div class="workshop-card-meta">
+                            <span class="workshop-card-trainer">Rajesh Kumar</span>
+                            <span class="workshop-card-location">Bhopal, MP</span>
+                        </div>
+                        <div class="workshop-card-price">₹3,500</div>
+                        <a href="workshop-detail.html" class="btn btn-primary">Learn More</a>
+                    </div>
+                </div>
+                
+                <div class="workshop-card">
+                    <div class="workshop-card-image">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=360&fit=crop" alt="Advanced Block Printing">
+                        <button class="workshop-card-like" aria-label="Like workshop">♡</button>
+                    </div>
+                    <div class="workshop-card-content">
+                        <h3 class="workshop-card-title">Advanced Block Printing</h3>
+                        <p class="workshop-card-description">Take your block printing skills to the next level with advanced techniques and complex patterns.</p>
+                        <div class="workshop-card-meta">
+                            <span class="workshop-card-trainer">Rajesh Kumar</span>
+                            <span class="workshop-card-location">Bhopal, MP</span>
+                        </div>
+                        <div class="workshop-card-price">₹4,500</div>
+                        <a href="workshop-detail.html" class="btn btn-primary">Learn More</a>
+                    </div>
+                </div>
+                
+                <div class="workshop-card">
+                    <div class="workshop-card-image">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=360&fit=crop" alt="Natural Dye Workshop">
+                        <button class="workshop-card-like" aria-label="Like workshop">♡</button>
+                    </div>
+                    <div class="workshop-card-content">
+                        <h3 class="workshop-card-title">Natural Dye Preparation</h3>
+                        <p class="workshop-card-description">Learn to create vibrant colors from natural sources for your block printing projects.</p>
+                        <div class="workshop-card-meta">
+                            <span class="workshop-card-trainer">Rajesh Kumar</span>
+                            <span class="workshop-card-location">Bhopal, MP</span>
+                        </div>
+                        <div class="workshop-card-price">₹2,800</div>
+                        <a href="workshop-detail.html" class="btn btn-primary">Learn More</a>
+                    </div>
+                </div>
+                
+                <div class="workshop-card">
+                    <div class="workshop-card-image">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=360&fit=crop" alt="Block Carving Workshop">
+                        <button class="workshop-card-like" aria-label="Like workshop">♡</button>
+                    </div>
+                    <div class="workshop-card-content">
+                        <h3 class="workshop-card-title">Wooden Block Carving</h3>
+                        <p class="workshop-card-description">Learn to carve your own printing blocks with traditional tools and techniques.</p>
+                        <div class="workshop-card-meta">
+                            <span class="workshop-card-trainer">Rajesh Kumar</span>
+                            <span class="workshop-card-location">Bhopal, MP</span>
+                        </div>
+                        <div class="workshop-card-price">₹3,200</div>
+                        <a href="workshop-detail.html" class="btn btn-primary">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Story of the Trainer Section -->
+    <section class="section ">
+        <div class="container">
+            <div class="trainer-story">
+                <div class="trainer-story-image">
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=360&fit=crop" alt="Image">
+                </div>
+                <div>
+                    <h2>The Story of Rajesh Kumar</h2>
+                    <p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: var(--spacing-md);">
+                        Rajesh Kumar's journey with block printing began at the age of 12, when he first watched his grandfather create intricate patterns on fabric. What started as curiosity soon became a lifelong passion. He spent years mastering the craft, learning not just the techniques but the stories behind each motif, the significance of each color, and the cultural heritage embedded in every pattern.
+                    </p>
+                    <p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: var(--spacing-md);">
+                        Today, Rajesh is recognized as one of the leading block printing artisans in Madhya Pradesh. His work has been exhibited in galleries across India, and he has collaborated with designers to create contemporary pieces that honor traditional techniques. But his greatest joy comes from teaching others, sharing the knowledge that has been passed down through generations.
+                    </p>
+                    <p style="font-size: 1.1rem; line-height: 1.8;">
+                        "Every pattern tells a story," says Rajesh. "When I teach someone block printing, I'm not just teaching them a skill—I'm sharing a piece of our cultural heritage. That's what makes this work so meaningful to me."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Kalp Design Studio</h4>
+                    <p style="color: rgba(255,255,255,0.8); margin-bottom: var(--spacing-md);">Handcrafted art and craft from the heart of Madhya Pradesh.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="workshops.html">Workshops</a></li>
+                        <li><a href="trainers.html">Trainers</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="products.html?category=lamps">Lamps</a></li>
+                        <li><a href="products.html?category=cushion-covers">Cushion Covers</a></li>
+                        <li><a href="products.html?category=rugs">Rugs</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="mailto:info@kalpdesignstudio.com">info@kalpdesignstudio.com</a></li>
+                        <li><a href="tel:+919876543210">+91 98765 43210</a></li>
+                        <li style="color: rgba(255,255,255,0.8);">Madhya Pradesh, India</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Kalp Design Studio. All rights reserved. Crafted with happiness, knowledge, love & culture.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="js/main.js"></script>
+</body>
+</html>
+

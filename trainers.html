@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trainers - Kalp Design Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Edu+AU+VIC+WA+NT+Hand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        @font-face {
+            font-family: 'Manrope';
+            src: url('manrope_font/Manrope-Regular.ttf') format('truetype');
+            font-weight: 400;
+        }
+        @font-face {
+            font-family: 'Manrope';
+            src: url('manrope_font/Manrope-Medium.ttf') format('truetype');
+            font-weight: 500;
+        }
+        @font-face {
+            font-family: 'Manrope';
+            src: url('manrope_font/Manrope-SemiBold.ttf') format('truetype');
+            font-weight: 600;
+        }
+        @font-face {
+            font-family: 'Manrope';
+            src: url('manrope_font/Manrope-Bold.ttf') format('truetype');
+            font-weight: 700;
+        }
+        
+        .hero-banner {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--spacing-xxl);
+            align-items: center;
+            margin-bottom: var(--spacing-xxl);
+            padding: var(--spacing-xl);
+            background: linear-gradient(135deg, var(--primary-yellow) 0%, var(--secondary-orange) 100%);
+            border-radius: 8px;
+        }
+        
+        .hero-banner-content h1 {
+            color: white;
+            margin-bottom: var(--spacing-md);
+        }
+        
+        .hero-banner-content p {
+            color: white;
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+        
+        .hero-banner-image img {
+            width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+        }
+        
+        .section-header {
+            text-align: center;
+            margin-bottom: var(--spacing-xl);
+        }
+    </style>
+</head>
+<body>
+    <!-- Main Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <img src="images/logo.svg" alt="Kalp Design Studio" style="height: 40px; width: auto;">
+                    <span>Kalp Design Studio</span>
+                </a>
+                
+                <nav class="main-nav">
+                    <a href="products.html">Products</a>
+                    <a href="workshops.html">Workshops</a>
+                    <a href="about.html">About</a>
+                </nav>
+                
+                <div class="search-bar">
+                    <form>
+                        <input type="text" placeholder="Search products, workshops, trainers...">
+                        <button type="submit">Search</button>
+                    </form>
+                </div>
+                
+                <button class="mobile-menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+        
+        <nav class="mobile-menu">
+            <ul>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="workshops.html">Workshops</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <!-- Sub Navigation -->
+    <nav class="sub-nav">
+        <div class="container">
+            <ul class="sub-nav-content">
+                <li class="sub-nav-item">
+                    <a href="products.html?category=lamps">Lamps</a>
+                    <div class="sub-nav-dropdown">
+                        <a href="products.html?category=lamps&sub=table">Table Lamps</a>
+                        <a href="products.html?category=lamps&sub=floor">Floor Lamps</a>
+                        <a href="products.html?category=lamps&sub=wall">Wall Lamps</a>
+                    </div>
+                </li>
+                <li class="sub-nav-item">
+                    <a href="products.html?category=cushion-covers">Cushion Covers</a>
+                    <div class="sub-nav-dropdown">
+                        <a href="products.html?category=cushion-covers&sub=block-print">Block Print</a>
+                        <a href="products.html?category=cushion-covers&sub=embroidery">Embroidery</a>
+                        <a href="products.html?category=cushion-covers&sub=handwoven">Handwoven</a>
+                    </div>
+                </li>
+                <li class="sub-nav-item">
+                    <a href="products.html?category=rugs">Rugs</a>
+                    <div class="sub-nav-dropdown">
+                        <a href="products.html?category=rugs&sub=traditional">Traditional</a>
+                        <a href="products.html?category=rugs&sub=modern">Modern</a>
+                        <a href="products.html?category=rugs&sub=custom">Custom</a>
+                    </div>
+                </li>
+                <li class="sub-nav-item">
+                    <a href="workshops.html">Workshops</a>
+                    <div class="sub-nav-dropdown">
+                        <a href="workshops.html?type=block-printing">Block Printing</a>
+                        <a href="workshops.html?type=embroidery">Embroidery</a>
+                        <a href="workshops.html?type=weaving">Weaving</a>
+                    </div>
+                </li>
+                <li class="sub-nav-item">
+                    <a href="trainers.html">Trainers</a>
+                    <div class="sub-nav-dropdown">
+                        <a href="trainers.html?specialty=block-printing">Block Printing Experts</a>
+                        <a href="trainers.html?specialty=embroidery">Embroidery Masters</a>
+                        <a href="trainers.html?specialty=weaving">Weaving Artisans</a>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    
+    <!-- Hero Banner Section -->
+    <section class="section">
+        <div class="container">
+            <div class="hero-banner">
+                <div class="hero-banner-content">
+                    <h1>Meet Our Master Trainers</h1>
+                    <p>Our trainers are master artisans who have dedicated their lives to preserving and sharing traditional Indian craft techniques. Each brings decades of experience, passion, and cultural knowledge to every workshop.</p>
+                </div>
+                <div class="hero-banner-image">
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=360&fit=crop
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Popular Trainers Section -->
+    <section class="section" style="background-color: white;">
+        <div class="container">
+            <div class="section-header">
+                <h2>Popular Trainers</h2>
+                <p class="section-description">Our most sought-after trainers, loved by students for their expertise and teaching style.</p>
+            </div>
+            
+            <div class="grid grid-3">
+                <div class="trainer-card">
+                    <div class="trainer-card-image">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=300&fit=crop" alt="Rajesh Kumar">
+                    </div>
+                    <div class="trainer-card-content">
+                        <h3 class="trainer-card-name">Rajesh Kumar</h3>
+                        <p class="trainer-card-specialty">Block Printing Master</p>
+                        <a href="trainer-detail.html" class="btn btn-primary trainer-card-btn">See Workshops</a>
+                    </div>
+                </div>
+                
+                <div class="trainer-card">
+                    <div class="trainer-card-image">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=300&h=300&fit=crop" alt="Meera Devi">
+                    </div>
+                    <div class="trainer-card-content">
+                        <h3 class="trainer-card-name">Meera Devi</h3>
+                        <p class="trainer-card-specialty">Embroidery Artist</p>
+                        <a href="trainer-detail.html" class="btn btn-primary trainer-card-btn">See Workshops</a>
+                    </div>
+                </div>
+                
+                <div class="trainer-card">
+                    <div class="trainer-card-image">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=300&h=300&fit=crop" alt="Vikram Singh">
+                    </div>
+                    <div class="trainer-card-content">
+                        <h3 class="trainer-card-name">Vikram Singh</h3>
+                        <p class="trainer-card-specialty">Weaving Expert</p>
+                        <a href="trainer-detail.html" class="btn btn-primary trainer-card-btn">See Workshops</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Best in Themes Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Best in Themes</h2>
+                <p class="section-description">Specialized trainers excelling in specific craft techniques.</p>
+            </div>
+            
+            <div class="grid grid-3">
+                <div class="trainer-card">
+                    <div class="trainer-card-image">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=300&h=300&fit=crop" alt="Lakshmi Bai">
+                    </div>
+                    <div class="trainer-card-content">
+                        <h3 class="trainer-card-name">Lakshmi Bai</h3>
+                        <p class="trainer-card-specialty">Natural Dye Specialist</p>
+                        <a href="trainer-detail.html" class="btn btn-primary trainer-card-btn">See Workshops</a>
+                    </div>
+                </div>
+                
+                <div class="trainer-card">
+                    <div class="trainer-card-image">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=300&h=300&fit=crop" alt="Suresh Kumar">
+                    </div>
+                    <div class="trainer-card-content">
+                        <h3 class="trainer-card-name">Suresh Kumar</h3>
+                        <p class="trainer-card-specialty">Pottery Master</p>
+                        <a href="trainer-detail.html" class="btn btn-primary trainer-card-btn">See Workshops</a>
+                    </div>
+                </div>
+                
+                <div class="trainer-card">
+                    <div class="trainer-card-image">
+                        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=300&h=300&fit=crop" alt="Ramesh Patel">
+                    </div>
+                    <div class="trainer-card-content">
+                        <h3 class="trainer-card-name">Ramesh Patel</h3>
+                        <p class="trainer-card-specialty">Bamboo Craft Expert</p>
+                        <a href="trainer-detail.html" class="btn btn-primary trainer-card-btn">See Workshops</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Kalp Design Studio</h4>
+                    <p style="color: rgba(255,255,255,0.8); margin-bottom: var(--spacing-md);">Handcrafted art and craft from the heart of Madhya Pradesh.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="workshops.html">Workshops</a></li>
+                        <li><a href="trainers.html">Trainers</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="products.html?category=lamps">Lamps</a></li>
+                        <li><a href="products.html?category=cushion-covers">Cushion Covers</a></li>
+                        <li><a href="products.html?category=rugs">Rugs</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="mailto:info@kalpdesignstudio.com">info@kalpdesignstudio.com</a></li>
+                        <li><a href="tel:+919876543210">+91 98765 43210</a></li>
+                        <li style="color: rgba(255,255,255,0.8);">Madhya Pradesh, India</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Kalp Design Studio. All rights reserved. Crafted with happiness, knowledge, love & culture.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="js/main.js"></script>
+</body>
+</html>
+

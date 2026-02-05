@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workshop Detail - Kalp Design Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Edu+AU+VIC+WA+NT+Hand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        @font-face {
+            font-family: 'Manrope';
+            src: url('manrope_font/Manrope-Regular.ttf') format('truetype');
+            font-weight: 400;
+        }
+        @font-face {
+            font-family: 'Manrope';
+            src: url('manrope_font/Manrope-Medium.ttf') format('truetype');
+            font-weight: 500;
+        }
+        @font-face {
+            font-family: 'Manrope';
+            src: url('manrope_font/Manrope-SemiBold.ttf') format('truetype');
+            font-weight: 600;
+        }
+        @font-face {
+            font-family: 'Manrope';
+            src: url('manrope_font/Manrope-Bold.ttf') format('truetype');
+            font-weight: 700;
+        }
+        
+        .workshop-detail-top {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--spacing-xxl);
+            margin-bottom: var(--spacing-xxl);
+            align-items: start;
+        }
+        
+        .workshop-detail-image {
+            position: relative;
+        }
+        
+        .workshop-detail-image img {
+            width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+        }
+        
+        .workshop-detail-info h1 {
+            margin-bottom: var(--spacing-md);
+        }
+        
+        .workshop-detail-price {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--secondary-orange);
+            margin-bottom: var(--spacing-md);
+        }
+        
+        .workshop-detail-description {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: var(--spacing-lg);
+        }
+        
+        .more-from-trainer {
+            background-color: white;
+            padding: var(--spacing-xl);
+            border-radius: 8px;
+            margin-bottom: var(--spacing-xxl);
+        }
+        
+        .more-from-trainer-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: var(--spacing-lg);
+        }
+        
+        .reviews-section {
+            background-color: white;
+            padding: var(--spacing-xl);
+            border-radius: 8px;
+            margin-bottom: var(--spacing-xxl);
+        }
+        
+        .review-item {
+            padding: var(--spacing-md);
+            border-bottom: 1px solid var(--sand-grey);
+            margin-bottom: var(--spacing-md);
+        }
+        
+        .review-item:last-child {
+            border-bottom: none;
+        }
+        
+        .review-rating {
+            color: var(--primary-yellow);
+            margin-bottom: var(--spacing-xs);
+        }
+        
+        .review-author {
+            font-weight: 600;
+            color: var(--secondary-orange);
+        }
+    </style>
+</head>
+<body>
+    <!-- Main Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <img src="images/logo.svg" alt="Kalp Design Studio" style="height: 40px; width: auto;">
+                    <span>Kalp Design Studio</span>
+                </a>
+                
+                <nav class="main-nav">
+                    <a href="products.html">Products</a>
+                    <a href="workshops.html">Workshops</a>
+                    <a href="about.html">About</a>
+                </nav>
+                
+                <div class="search-bar">
+                    <form>
+                        <input type="text" placeholder="Search products, workshops, trainers...">
+                        <button type="submit">Search</button>
+                    </form>
+                </div>
+                
+                <button class="mobile-menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+        
+        <nav class="mobile-menu">
+            <ul>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="workshops.html">Workshops</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <!-- Sub Navigation -->
+    <nav class="sub-nav">
+        <div class="container">
+            <ul class="sub-nav-content">
+                <li class="sub-nav-item">
+                    <a href="products.html?category=lamps">Lamps</a>
+                    <div class="sub-nav-dropdown">
+                        <a href="products.html?category=lamps&sub=table">Table Lamps</a>
+                        <a href="products.html?category=lamps&sub=floor">Floor Lamps</a>
+                        <a href="products.html?category=lamps&sub=wall">Wall Lamps</a>
+                    </div>
+                </li>
+                <li class="sub-nav-item">
+                    <a href="products.html?category=cushion-covers">Cushion Covers</a>
+                    <div class="sub-nav-dropdown">
+                        <a href="products.html?category=cushion-covers&sub=block-print">Block Print</a>
+                        <a href="products.html?category=cushion-covers&sub=embroidery">Embroidery</a>
+                        <a href="products.html?category=cushion-covers&sub=handwoven">Handwoven</a>
+                    </div>
+                </li>
+                <li class="sub-nav-item">
+                    <a href="products.html?category=rugs">Rugs</a>
+                    <div class="sub-nav-dropdown">
+                        <a href="products.html?category=rugs&sub=traditional">Traditional</a>
+                        <a href="products.html?category=rugs&sub=modern">Modern</a>
+                        <a href="products.html?category=rugs&sub=custom">Custom</a>
+                    </div>
+                </li>
+                <li class="sub-nav-item">
+                    <a href="workshops.html">Workshops</a>
+                    <div class="sub-nav-dropdown">
+                        <a href="workshops.html?type=block-printing">Block Printing</a>
+                        <a href="workshops.html?type=embroidery">Embroidery</a>
+                        <a href="workshops.html?type=weaving">Weaving</a>
+                    </div>
+                </li>
+                <li class="sub-nav-item">
+                    <a href="trainers.html">Trainers</a>
+                    <div class="sub-nav-dropdown">
+                        <a href="trainers.html?specialty=block-printing">Block Printing Experts</a>
+                        <a href="trainers.html?specialty=embroidery">Embroidery Masters</a>
+                        <a href="trainers.html?specialty=weaving">Weaving Artisans</a>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    
+    <!-- Workshop Detail Top Section -->
+    <section class="section">
+        <div class="container">
+            <div class="workshop-detail-top">
+                <div class="workshop-detail-info">
+                    <h1>Block Printing Masterclass</h1>
+                    <p class="workshop-detail-description">
+                        Join master craftsman Rajesh Kumar for an immersive journey into the ancient art of block printing. This comprehensive workshop covers everything from understanding traditional motifs to creating your own beautiful printed fabrics.
+                    </p>
+                    <p class="workshop-detail-description">
+                        Over the course of two days, you'll learn the fundamentals of block printing, including how to prepare fabric, mix natural dyes, and use wooden blocks to create intricate patterns. Each participant will create their own set of printed pieces to take home.
+                    </p>
+                    <div style="margin-bottom: var(--spacing-md);">
+                        <p style="font-weight: 600; margin-bottom: var(--spacing-xs);">Duration: 2 days (6 hours each day)</p>
+                        <p style="font-weight: 600; margin-bottom: var(--spacing-xs);">Location: Bhopal, Madhya Pradesh</p>
+                        <p style="font-weight: 600; margin-bottom: var(--spacing-xs);">Materials: All included</p>
+                    </div>
+                    <div class="workshop-detail-price">₹3,500</div>
+                    <a href="#" class="btn btn-primary" style="font-size: 1.2rem; padding: var(--spacing-md) var(--spacing-xl);">Book Now</a>
+                </div>
+                
+                <div class="workshop-detail-image contour-bg">
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=600&fit=crop" alt="Block Printing Workshop">
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- More From This Trainer Section -->
+    <section class="section" style="background-color: white;">
+        <div class="container">
+            <div class="more-from-trainer">
+                <div class="more-from-trainer-header">
+                    <h2>More From This Trainer</h2>
+                    <a href="trainer-detail.html" class="btn btn-outline">Explore Trainer</a>
+                </div>
+                <div class="grid grid-2">
+                    <div class="workshop-card">
+                        <div class="workshop-card-image">
+                            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=360&fit=crop" alt="Advanced Block Printing">
+                            <button class="workshop-card-like" aria-label="Like workshop">♡</button>
+                        </div>
+                        <div class="workshop-card-content">
+                            <h3 class="workshop-card-title">Advanced Block Printing</h3>
+                            <p class="workshop-card-description">Take your block printing skills to the next level with advanced techniques and complex patterns.</p>
+                            <div class="workshop-card-meta">
+                                <span class="workshop-card-trainer">Rajesh Kumar</span>
+                                <span class="workshop-card-location">Bhopal, MP</span>
+                            </div>
+                            <div class="workshop-card-price">₹4,500</div>
+                            <a href="workshop-detail.html" class="btn btn-primary">Learn More</a>
+                        </div>
+                    </div>
+                    
+                    <div class="workshop-card">
+                        <div class="workshop-card-image">
+                            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=360&fit=crop" alt="Natural Dye Workshop">
+                            <button class="workshop-card-like" aria-label="Like workshop">♡</button>
+                        </div>
+                        <div class="workshop-card-content">
+                            <h3 class="workshop-card-title">Natural Dye Preparation</h3>
+                            <p class="workshop-card-description">Learn to create vibrant colors from natural sources for your block printing projects.</p>
+                            <div class="workshop-card-meta">
+                                <span class="workshop-card-trainer">Rajesh Kumar</span>
+                                <span class="workshop-card-location">Bhopal, MP</span>
+                            </div>
+                            <div class="workshop-card-price">₹2,800</div>
+                            <a href="workshop-detail.html" class="btn btn-primary">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Related Workshops Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Related Workshops</h2>
+            <div class="grid grid-2">
+                <div class="workshop-card">
+                    <div class="workshop-card-image">
+                        <img src="https://images.unsplash.com/photo-1606092195730-5d7b9af1efc5?w=600&h=360&fit=crop" alt="Embroidery Workshop">
+                        <button class="workshop-card-like" aria-label="Like workshop">♡</button>
+                    </div>
+                    <div class="workshop-card-content">
+                        <h3 class="workshop-card-title">Traditional Embroidery Techniques</h3>
+                        <p class="workshop-card-description">Master the art of Indian embroidery including mirror work, kantha, and zardozi.</p>
+                        <div class="workshop-card-meta">
+                            <span class="workshop-card-trainer">Meera Devi</span>
+                            <span class="workshop-card-location">Indore, MP</span>
+                        </div>
+                        <div class="workshop-card-price">₹4,000</div>
+                        <a href="workshop-detail.html" class="btn btn-primary">Learn More</a>
+                    </div>
+                </div>
+                
+                <div class="workshop-card">
+                    <div class="workshop-card-image">
+                        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=400&h=400&fit=crop" alt="Weaving Workshop">
+                        <button class="workshop-card-like" aria-label="Like workshop">♡</button>
+                    </div>
+                    <div class="workshop-card-content">
+                        <h3 class="workshop-card-title">Hand Weaving Workshop</h3>
+                        <p class="workshop-card-description">Learn traditional hand weaving techniques from master weaver Vikram Singh.</p>
+                        <div class="workshop-card-meta">
+                            <span class="workshop-card-trainer">Vikram Singh</span>
+                            <span class="workshop-card-location">Gwalior, MP</span>
+                        </div>
+                        <div class="workshop-card-price">₹4,500</div>
+                        <a href="workshop-detail.html" class="btn btn-primary">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- People Also Liked Section -->
+    <section class="section" style="background-color: white;">
+        <div class="container">
+            <h2 class="section-title">People Also Liked</h2>
+            <div class="grid grid-2">
+                <div class="workshop-card">
+                    <div class="workshop-card-image">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=360&fit=crop" alt="Natural Dye Workshop">
+                        <button class="workshop-card-like" aria-label="Like workshop">♡</button>
+                    </div>
+                    <div class="workshop-card-content">
+                        <h3 class="workshop-card-title">Natural Dye Techniques</h3>
+                        <p class="workshop-card-description">Discover how to create beautiful colors from natural sources.</p>
+                        <div class="workshop-card-meta">
+                            <span class="workshop-card-trainer">Lakshmi Bai</span>
+                            <span class="workshop-card-location">Ujjain, MP</span>
+                        </div>
+                        <div class="workshop-card-price">₹3,000</div>
+                        <a href="workshop-detail.html" class="btn btn-primary">Learn More</a>
+                    </div>
+                </div>
+                
+                <div class="workshop-card">
+                    <div class="workshop-card-image">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=360&fit=crop" alt="Pottery Workshop">
+                        <button class="workshop-card-like" aria-label="Like workshop">♡</button>
+                    </div>
+                    <div class="workshop-card-content">
+                        <h3 class="workshop-card-title">Traditional Pottery Making</h3>
+                        <p class="workshop-card-description">Experience the meditative art of pottery making.</p>
+                        <div class="workshop-card-meta">
+                            <span class="workshop-card-trainer">Suresh Kumar</span>
+                            <span class="workshop-card-location">Jabalpur, MP</span>
+                        </div>
+                        <div class="workshop-card-price">₹2,800</div>
+                        <a href="workshop-detail.html" class="btn btn-primary">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Related Products Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Related Products</h2>
+            <div class="grid grid-3">
+                <div class="product-card">
+                    <div class="product-card-image">
+                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&h=400&fit=crop" alt="Block Print Lamp">
+                        <button class="product-card-wishlist" aria-label="Add to wishlist">♡</button>
+                    </div>
+                    <div class="product-card-content">
+                        <h3 class="product-card-title">The Story of Light</h3>
+                        <p class="product-card-subtitle">Hand-block printed with traditional motifs</p>
+                        <div class="product-card-price">₹2,500</div>
+                        <a href="product-detail.html" class="btn btn-primary product-card-btn">Buy Now</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-card-image">
+                        <img src="https://images.unsplash.com/photo-1586105251261-72a756497a11?w=400&h=400&fit=crop" alt="Block Print Cushion">
+                        <button class="product-card-wishlist" aria-label="Add to wishlist">♡</button>
+                    </div>
+                    <div class="product-card-content">
+                        <h3 class="product-card-title">Patterns of Heritage</h3>
+                        <p class="product-card-subtitle">Traditional block print cushion cover</p>
+                        <div class="product-card-price">₹1,900</div>
+                        <a href="product-detail.html" class="btn btn-primary product-card-btn">Buy Now</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-card-image">
+                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&h=400&fit=crop" alt="Block Print Wall Hanging">
+                        <button class="product-card-wishlist" aria-label="Add to wishlist">♡</button>
+                    </div>
+                    <div class="product-card-content">
+                        <h3 class="product-card-title">Wall Stories</h3>
+                        <p class="product-card-subtitle">Hand-block printed wall hanging</p>
+                        <div class="product-card-price">₹3,500</div>
+                        <a href="product-detail.html" class="btn btn-primary product-card-btn">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Workshop Reviews Section -->
+    <section class="section" style="background-color: white;">
+        <div class="container">
+            <div class="reviews-section">
+                <h2 class="section-title" style="margin-bottom: var(--spacing-xl);">Workshop Reviews</h2>
+                
+                <div class="review-item">
+                    <div class="review-rating">★★★★★</div>
+                    <p style="margin-bottom: var(--spacing-xs);">"An absolutely amazing experience! Rajesh ji is a wonderful teacher, patient and knowledgeable. I learned so much and created beautiful pieces I'm proud of. Highly recommend!"</p>
+                    <p class="review-author">— Priya Sharma, Mumbai</p>
+                </div>
+                
+                <div class="review-item">
+                    <div class="review-rating">★★★★★</div>
+                    <p style="margin-bottom: var(--spacing-xs);">"This workshop exceeded all my expectations. The techniques taught are authentic and the materials provided are of excellent quality. Worth every rupee!"</p>
+                    <p class="review-author">— Anjali Patel, Delhi</p>
+                </div>
+                
+                <div class="review-item">
+                    <div class="review-rating">★★★★☆</div>
+                    <p style="margin-bottom: var(--spacing-xs);">"Great workshop! The only reason I'm giving 4 stars is because I wish it was longer. The two days flew by and I wanted to learn even more."</p>
+                    <p class="review-author">— Ravi Kumar, Bangalore</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Kalp Design Studio</h4>
+                    <p style="color: rgba(255,255,255,0.8); margin-bottom: var(--spacing-md);">Handcrafted art and craft from the heart of Madhya Pradesh.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="workshops.html">Workshops</a></li>
+                        <li><a href="trainers.html">Trainers</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="products.html?category=lamps">Lamps</a></li>
+                        <li><a href="products.html?category=cushion-covers">Cushion Covers</a></li>
+                        <li><a href="products.html?category=rugs">Rugs</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="mailto:info@kalpdesignstudio.com">info@kalpdesignstudio.com</a></li>
+                        <li><a href="tel:+919876543210">+91 98765 43210</a></li>
+                        <li style="color: rgba(255,255,255,0.8);">Madhya Pradesh, India</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Kalp Design Studio. All rights reserved. Crafted with happiness, knowledge, love & culture.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="js/main.js"></script>
+</body>
+</html>
+

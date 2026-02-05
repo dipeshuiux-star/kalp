@@ -1,0 +1,39 @@
+# .gitignore for Kalp Design Studio
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+/tmp/
+
+# Server files
+/tmp/kalp-server.pid
+/tmp/kalp-server.log
+/tmp/kalp-tunnel.pid
+/tmp/kalp-tunnel.log
+
+# Netlify
+.netlify/
+.netlify.toml.bak
+
+# Node modules (if any)
+node_modules/
+
+# Build files
+dist/
+build/

@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Kalp Design Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Edu+AU+VIC+WA+NT+Hand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        @font-face {
+            font-family: 'Manrope';
+            src: url('manrope_font/Manrope-Regular.ttf') format('truetype');
+            font-weight: 400;
+        }
+        @font-face {
+            font-family: 'Manrope';
+            src: url('manrope_font/Manrope-Medium.ttf') format('truetype');
+            font-weight: 500;
+        }
+        @font-face {
+            font-family: 'Manrope';
+            src: url('manrope_font/Manrope-SemiBold.ttf') format('truetype');
+            font-weight: 600;
+        }
+        @font-face {
+            font-family: 'Manrope';
+            src: url('manrope_font/Manrope-Bold.ttf') format('truetype');
+            font-weight: 700;
+        }
+        
+        .category-toggle {
+            display: flex;
+            justify-content: center;
+            gap: var(--spacing-md);
+            margin-bottom: var(--spacing-xl);
+            flex-wrap: wrap;
+        }
+        
+        .category-toggle-btn {
+            padding: var(--spacing-sm) var(--spacing-lg);
+            background-color: white;
+            border: 2px solid var(--sand-grey);
+            border-radius: 4px;
+            font-family: var(--font-body);
+            font-weight: 600;
+            color: var(--text-dark);
+            cursor: pointer;
+            transition: all var(--transition-fast);
+        }
+        
+        .category-toggle-btn:hover {
+            border-color: var(--secondary-orange);
+            color: var(--secondary-orange);
+        }
+        
+        .category-toggle-btn.active {
+            background-color: var(--primary-yellow);
+            border-color: var(--primary-yellow);
+            color: var(--text-dark);
+        }
+        
+        .technique-section {
+            margin-bottom: var(--spacing-xxl);
+            padding: var(--spacing-xl) 0;
+        }
+        
+        .technique-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--spacing-xl);
+            align-items: center;
+            margin-bottom: var(--spacing-xl);
+        }
+        
+        .technique-image {
+            position: relative;
+        }
+        
+        .technique-image img {
+            width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+    <!-- Main Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <img src="images/logo.svg" alt="Kalp Design Studio" style="height: 40px; width: auto;">
+                    <span>Kalp Design Studio</span>
+                </a>
+                
+                <nav class="main-nav">
+                    <a href="products.html">Products</a>
+                    <a href="workshops.html">Workshops</a>
+                    <a href="about.html">About</a>
+                </nav>
+                
+                <div class="search-bar">
+                    <form>
+                        <input type="text" placeholder="Search products, workshops, trainers...">
+                        <button type="submit">Search</button>
+                    </form>
+                </div>
+                
+                <button class="mobile-menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+        
+        <nav class="mobile-menu">
+            <ul>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="workshops.html">Workshops</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <!-- Sub Navigation -->
+    <nav class="sub-nav">
+        <div class="container">
+            <ul class="sub-nav-content">
+                <li class="sub-nav-item">
+                    <a href="products.html?category=lamps">Lamps</a>
+                    <div class="sub-nav-dropdown">
+                        <a href="products.html?category=lamps&sub=table">Table Lamps</a>
+                        <a href="products.html?category=lamps&sub=floor">Floor Lamps</a>
+                        <a href="products.html?category=lamps&sub=wall">Wall Lamps</a>
+                    </div>
+                </li>
+                <li class="sub-nav-item">
+                    <a href="products.html?category=cushion-covers">Cushion Covers</a>
+                    <div class="sub-nav-dropdown">
+                        <a href="products.html?category=cushion-covers&sub=block-print">Block Print</a>
+                        <a href="products.html?category=cushion-covers&sub=embroidery">Embroidery</a>
+                        <a href="products.html?category=cushion-covers&sub=handwoven">Handwoven</a>
+                    </div>
+                </li>
+                <li class="sub-nav-item">
+                    <a href="products.html?category=rugs">Rugs</a>
+                    <div class="sub-nav-dropdown">
+                        <a href="products.html?category=rugs&sub=traditional">Traditional</a>
+                        <a href="products.html?category=rugs&sub=modern">Modern</a>
+                        <a href="products.html?category=rugs&sub=custom">Custom</a>
+                    </div>
+                </li>
+                <li class="sub-nav-item">
+                    <a href="workshops.html">Workshops</a>
+                    <div class="sub-nav-dropdown">
+                        <a href="workshops.html?type=block-printing">Block Printing</a>
+                        <a href="workshops.html?type=embroidery">Embroidery</a>
+                        <a href="workshops.html?type=weaving">Weaving</a>
+                    </div>
+                </li>
+                <li class="sub-nav-item">
+                    <a href="trainers.html">Trainers</a>
+                    <div class="sub-nav-dropdown">
+                        <a href="trainers.html?specialty=block-printing">Block Printing Experts</a>
+                        <a href="trainers.html?specialty=embroidery">Embroidery Masters</a>
+                        <a href="trainers.html?specialty=weaving">Weaving Artisans</a>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    
+    <!-- Category Toggle Bar -->
+    <section class="section" style="padding-top: var(--spacing-xl);">
+        <div class="container">
+            <div class="category-toggle">
+                <button class="category-toggle-btn active" data-category="rugs">Rugs</button>
+                <button class="category-toggle-btn" data-category="lamps">Lamps</button>
+                <button class="category-toggle-btn" data-category="cushion-covers">Cushion Covers</button>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Product Grid -->
+    <section class="section" style="padding-top: 0;">
+        <div class="container">
+            <div class="grid grid-3">
+                <div class="product-card">
+                    <div class="product-card-image">
+                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&h=400&fit=crop" alt="Block Print Table Lamp">
+                        <button class="product-card-wishlist" aria-label="Add to wishlist">♡</button>
+                    </div>
+                    <div class="product-card-content">
+                        <h3 class="product-card-title">The Story of Light</h3>
+                        <p class="product-card-subtitle">Hand-block printed with traditional motifs</p>
+                        <div class="product-card-price">₹2,500</div>
+                        <a href="product-detail.html" class="btn btn-primary product-card-btn">Buy Now</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-card-image">
+                        <img src="https://images.unsplash.com/photo-1586105251261-72a756497a11?w=400&h=400&fit=crop" alt="Embroidered Cushion Cover">
+                        <button class="product-card-wishlist" aria-label="Add to wishlist">♡</button>
+                    </div>
+                    <div class="product-card-content">
+                        <h3 class="product-card-title">Threads of Tradition</h3>
+                        <p class="product-card-subtitle">Hand-embroidered with mirror work</p>
+                        <div class="product-card-price">₹1,800</div>
+                        <a href="product-detail.html" class="btn btn-primary product-card-btn">Buy Now</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-card-image">
+                        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=400&h=400&fit=crop" alt="Handwoven Rug">
+                        <button class="product-card-wishlist" aria-label="Add to wishlist">♡</button>
+                    </div>
+                    <div class="product-card-content">
+                        <h3 class="product-card-title">Woven Dreams</h3>
+                        <p class="product-card-subtitle">Handwoven with natural dyes</p>
+                        <div class="product-card-price">₹4,500</div>
+                        <a href="product-detail.html" class="btn btn-primary product-card-btn">Buy Now</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-card-image">
+                        <img src="https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?w=400&h=400&fit=crop" alt="Floor Lamp">
+                        <button class="product-card-wishlist" aria-label="Add to wishlist">♡</button>
+                    </div>
+                    <div class="product-card-content">
+                        <h3 class="product-card-title">Evening Glow</h3>
+                        <p class="product-card-subtitle">Handcrafted wooden base with block print shade</p>
+                        <div class="product-card-price">₹3,200</div>
+                        <a href="product-detail.html" class="btn btn-primary product-card-btn">Buy Now</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-card-image">
+                        <img src="https://images.unsplash.com/photo-1586105251261-72a756497a11?w=400&h=400&fit=crop" alt="Kantha Cushion Cover">
+                        <button class="product-card-wishlist" aria-label="Add to wishlist">♡</button>
+                    </div>
+                    <div class="product-card-content">
+                        <h3 class="product-card-title">Stitched Stories</h3>
+                        <p class="product-card-subtitle">Kantha embroidery technique</p>
+                        <div class="product-card-price">₹2,100</div>
+                        <a href="product-detail.html" class="btn btn-primary product-card-btn">Buy Now</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-card-image">
+                        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=400&h=400&fit=crop" alt="Traditional Rug">
+                        <button class="product-card-wishlist" aria-label="Add to wishlist">♡</button>
+                    </div>
+                    <div class="product-card-content">
+                        <h3 class="product-card-title">Heritage Patterns</h3>
+                        <p class="product-card-subtitle">Traditional motifs handwoven</p>
+                        <div class="product-card-price">₹5,500</div>
+                        <a href="product-detail.html" class="btn btn-primary product-card-btn">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Specialised Technique Section - Block Printing -->
+    <section class="section technique-section contour-bg">
+        <div class="container">
+            <div class="technique-content">
+                <div>
+                    <h2>Block Printing</h2>
+                    <p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: var(--spacing-md);">
+                        Block printing is an ancient Indian craft technique where intricate designs are carved onto wooden blocks, which are then dipped in natural dyes and pressed onto fabric. This technique has been practiced in Madhya Pradesh for over 500 years, with each region developing its own unique style and motifs.
+                    </p>
+                    <p style="font-size: 1.1rem; line-height: 1.8;">
+                        The process involves multiple steps: designing the pattern, carving the wooden block, preparing natural dyes, and carefully printing each motif by hand. The result is a beautiful, one-of-a-kind piece that carries the warmth and character of traditional Indian craftsmanship.
+                    </p>
+                </div>
+                <div class="technique-image">
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=360&fit=crop" alt="Block Printing Technique">
+                </div>
+            </div>
+            
+            <h3 style="margin-bottom: var(--spacing-lg);">Block Printing Products</h3>
+            <div class="grid grid-3">
+                <div class="product-card">
+                    <div class="product-card-image">
+                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&h=400&fit=crop" alt="Block Print Lamp">
+                        <button class="product-card-wishlist" aria-label="Add to wishlist">♡</button>
+                    </div>
+                    <div class="product-card-content">
+                        <h3 class="product-card-title">The Story of Light</h3>
+                        <p class="product-card-subtitle">Hand-block printed with traditional motifs</p>
+                        <div class="product-card-price">₹2,500</div>
+                        <a href="product-detail.html" class="btn btn-primary product-card-btn">Buy Now</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-card-image">
+                        <img src="https://images.unsplash.com/photo-1586105251261-72a756497a11?w=400&h=400&fit=crop" alt="Block Print Cushion">
+                        <button class="product-card-wishlist" aria-label="Add to wishlist">♡</button>
+                    </div>
+                    <div class="product-card-content">
+                        <h3 class="product-card-title">Patterns of Heritage</h3>
+                        <p class="product-card-subtitle">Traditional block print cushion cover</p>
+                        <div class="product-card-price">₹1,900</div>
+                        <a href="product-detail.html" class="btn btn-primary product-card-btn">Buy Now</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-card-image">
+                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&h=400&fit=crop" alt="Block Print Wall Hanging">
+                        <button class="product-card-wishlist" aria-label="Add to wishlist">♡</button>
+                    </div>
+                    <div class="product-card-content">
+                        <h3 class="product-card-title">Wall Stories</h3>
+                        <p class="product-card-subtitle">Hand-block printed wall hanging</p>
+                        <div class="product-card-price">₹3,500</div>
+                        <a href="product-detail.html" class="btn btn-primary product-card-btn">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="margin-top: var(--spacing-xl); padding: var(--spacing-lg); background-color: white; border-radius: 8px;">
+                <div class="grid grid-2" style="align-items: center;">
+                    <div>
+                        <h3 style="margin-bottom: var(--spacing-sm);">Want to learn this technique?</h3>
+                        <p>Join our Block Printing Masterclass and learn from master artisan Rajesh Kumar.</p>
+                    </div>
+                    <div>
+                        <div class="workshop-card">
+                            <div class="workshop-card-image">
+                                <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=360&fit=crop" alt="Block Printing Workshop">
+                                <button class="workshop-card-like" aria-label="Like workshop">♡</button>
+                            </div>
+                            <div class="workshop-card-content">
+                                <h3 class="workshop-card-title">Block Printing Masterclass</h3>
+                                <p class="workshop-card-description">Learn the ancient art of block printing from master craftsman Rajesh Kumar.</p>
+                                <div class="workshop-card-meta">
+                                    <span class="workshop-card-trainer">Rajesh Kumar</span>
+                                    <span class="workshop-card-location">Bhopal, MP</span>
+                                </div>
+                                <div class="workshop-card-price">₹3,500</div>
+                                <a href="workshop-detail.html" class="btn btn-primary">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Specialised Technique Section - Embroidery -->
+    <section class="section technique-section" style="background-color: white;">
+        <div class="container">
+            <div class="technique-content">
+                <div class="technique-image">
+                    <img src="https://images.unsplash.com/photo-1606092195730-5d7b9af1efc5?w=600&h=360&fit=crop" alt="Embroidery Technique">
+                </div>
+                <div>
+                    <h2>Embroidery</h2>
+                    <p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: var(--spacing-md);">
+                        Indian embroidery is a rich tradition that encompasses various techniques including mirror work, kantha, zardozi, and chikankari. Each technique has its own history, cultural significance, and aesthetic appeal. Our artisans specialize in preserving these traditional methods while creating contemporary designs.
+                    </p>
+                    <p style="font-size: 1.1rem; line-height: 1.8;">
+                        The embroidery process requires patience, skill, and an eye for detail. Artisans spend hours creating intricate patterns, often telling stories through their stitches. Each piece is a labor of love, reflecting the dedication and artistry of the craftspeople who create them.
+                    </p>
+                </div>
+            </div>
+            
+            <h3 style="margin-bottom: var(--spacing-lg);">Embroidery Products</h3>
+            <div class="grid grid-3">
+                <div class="product-card">
+                    <div class="product-card-image">
+                        <img src="https://images.unsplash.com/photo-1586105251261-72a756497a11?w=400&h=400&fit=crop" alt="Embroidered Cushion">
+                        <button class="product-card-wishlist" aria-label="Add to wishlist">♡</button>
+                    </div>
+                    <div class="product-card-content">
+                        <h3 class="product-card-title">Threads of Tradition</h3>
+                        <p class="product-card-subtitle">Hand-embroidered with mirror work</p>
+                        <div class="product-card-price">₹1,800</div>
+                        <a href="product-detail.html" class="btn btn-primary product-card-btn">Buy Now</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-card-image">
+                        <img src="https://images.unsplash.com/photo-1586105251261-72a756497a11?w=400&h=400&fit=crop" alt="Kantha Cushion">
+                        <button class="product-card-wishlist" aria-label="Add to wishlist">♡</button>
+                    </div>
+                    <div class="product-card-content">
+                        <h3 class="product-card-title">Stitched Stories</h3>
+                        <p class="product-card-subtitle">Kantha embroidery technique</p>
+                        <div class="product-card-price">₹2,100</div>
+                        <a href="product-detail.html" class="btn btn-primary product-card-btn">Buy Now</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-card-image">
+                        <img src="https://images.unsplash.com/photo-1586105251261-72a756497a11?w=400&h=400&fit=crop" alt="Zardozi Cushion">
+                        <button class="product-card-wishlist" aria-label="Add to wishlist">♡</button>
+                    </div>
+                    <div class="product-card-content">
+                        <h3 class="product-card-title">Golden Threads</h3>
+                        <p class="product-card-subtitle">Zardozi embroidery with metallic threads</p>
+                        <div class="product-card-price">₹3,200</div>
+                        <a href="product-detail.html" class="btn btn-primary product-card-btn">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="margin-top: var(--spacing-xl); padding: var(--spacing-lg); background-color: var(--bg-off-white); border-radius: 8px;">
+                <div class="grid grid-2" style="align-items: center;">
+                    <div>
+                        <h3 style="margin-bottom: var(--spacing-sm);">Want to learn this technique?</h3>
+                        <p>Join our Traditional Embroidery Techniques workshop with Meera Devi.</p>
+                    </div>
+                    <div>
+                        <div class="workshop-card">
+                            <div class="workshop-card-image">
+                                <img src="https://images.unsplash.com/photo-1606092195730-5d7b9af1efc5?w=600&h=360&fit=crop" alt="Embroidery Workshop">
+                                <button class="workshop-card-like" aria-label="Like workshop">♡</button>
+                            </div>
+                            <div class="workshop-card-content">
+                                <h3 class="workshop-card-title">Traditional Embroidery Techniques</h3>
+                                <p class="workshop-card-description">Master the art of Indian embroidery including mirror work, kantha, and zardozi.</p>
+                                <div class="workshop-card-meta">
+                                    <span class="workshop-card-trainer">Meera Devi</span>
+                                    <span class="workshop-card-location">Indore, MP</span>
+                                </div>
+                                <div class="workshop-card-price">₹4,000</div>
+                                <a href="workshop-detail.html" class="btn btn-primary">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Specialised Technique Section - Weaving -->
+    <section class="section technique-section contour-bg">
+        <div class="container">
+            <div class="technique-content">
+                <div>
+                    <h2>Hand Weaving</h2>
+                    <p style="font-size: 1.1rem; line-height: 1.8; margin-bottom: var(--spacing-md);">
+                        Hand weaving is one of the oldest crafts in India, with a history spanning thousands of years. Our weavers use traditional looms to create beautiful rugs, textiles, and home decor items. The process involves carefully setting up the warp threads, then weaving the weft threads through them to create intricate patterns.
+                    </p>
+                    <p style="font-size: 1.1rem; line-height: 1.8;">
+                        Each woven piece tells a story through its patterns, colors, and textures. Natural dyes derived from plants, minerals, and other organic sources are used to create a rich palette of colors. The result is a durable, beautiful product that can last for generations.
+                    </p>
+                </div>
+                <div class="technique-image">
+                    <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=400&h=400&fit=crop" alt="Weaving Technique">
+                </div>
+            </div>
+            
+            <h3 style="margin-bottom: var(--spacing-lg);">Handwoven Products</h3>
+            <div class="grid grid-3">
+                <div class="product-card">
+                    <div class="product-card-image">
+                        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=400&h=400&fit=crop" alt="Handwoven Rug">
+                        <button class="product-card-wishlist" aria-label="Add to wishlist">♡</button>
+                    </div>
+                    <div class="product-card-content">
+                        <h3 class="product-card-title">Woven Dreams</h3>
+                        <p class="product-card-subtitle">Handwoven with natural dyes</p>
+                        <div class="product-card-price">₹4,500</div>
+                        <a href="product-detail.html" class="btn btn-primary product-card-btn">Buy Now</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-card-image">
+                        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=400&h=400&fit=crop" alt="Traditional Rug">
+                        <button class="product-card-wishlist" aria-label="Add to wishlist">♡</button>
+                    </div>
+                    <div class="product-card-content">
+                        <h3 class="product-card-title">Heritage Patterns</h3>
+                        <p class="product-card-subtitle">Traditional motifs handwoven</p>
+                        <div class="product-card-price">₹5,500</div>
+                        <a href="product-detail.html" class="btn btn-primary product-card-btn">Buy Now</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-card-image">
+                        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=400&h=400&fit=crop" alt="Modern Rug">
+                        <button class="product-card-wishlist" aria-label="Add to wishlist">♡</button>
+                    </div>
+                    <div class="product-card-content">
+                        <h3 class="product-card-title">Contemporary Weave</h3>
+                        <p class="product-card-subtitle">Modern design with traditional technique</p>
+                        <div class="product-card-price">₹4,800</div>
+                        <a href="product-detail.html" class="btn btn-primary product-card-btn">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="margin-top: var(--spacing-xl); padding: var(--spacing-lg); background-color: white; border-radius: 8px;">
+                <div class="grid grid-2" style="align-items: center;">
+                    <div>
+                        <h3 style="margin-bottom: var(--spacing-sm);">Want to learn this technique?</h3>
+                        <p>Join our Hand Weaving workshop with Vikram Singh.</p>
+                    </div>
+                    <div>
+                        <div class="workshop-card">
+                            <div class="workshop-card-image">
+                                <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=360&fit=crop" alt="Weaving Workshop">
+                                <button class="workshop-card-like" aria-label="Like workshop">♡</button>
+                            </div>
+                            <div class="workshop-card-content">
+                                <h3 class="workshop-card-title">Hand Weaving Workshop</h3>
+                                <p class="workshop-card-description">Learn traditional hand weaving techniques from master weaver Vikram Singh.</p>
+                                <div class="workshop-card-meta">
+                                    <span class="workshop-card-trainer">Vikram Singh</span>
+                                    <span class="workshop-card-location">Gwalior, MP</span>
+                                </div>
+                                <div class="workshop-card-price">₹4,500</div>
+                                <a href="workshop-detail.html" class="btn btn-primary">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Kalp Design Studio</h4>
+                    <p style="color: rgba(255,255,255,0.8); margin-bottom: var(--spacing-md);">Handcrafted art and craft from the heart of Madhya Pradesh.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="workshops.html">Workshops</a></li>
+                        <li><a href="trainers.html">Trainers</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="products.html?category=lamps">Lamps</a></li>
+                        <li><a href="products.html?category=cushion-covers">Cushion Covers</a></li>
+                        <li><a href="products.html?category=rugs">Rugs</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="mailto:info@kalpdesignstudio.com">info@kalpdesignstudio.com</a></li>
+                        <li><a href="tel:+919876543210">+91 98765 43210</a></li>
+                        <li style="color: rgba(255,255,255,0.8);">Madhya Pradesh, India</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Kalp Design Studio. All rights reserved. Crafted with happiness, knowledge, love & culture.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="js/main.js"></script>
+</body>
+</html>
+

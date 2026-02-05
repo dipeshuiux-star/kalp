@@ -1,0 +1,12 @@
+<svg width="300" height="300" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="300" fill="#F7F4EF"/>
+  <circle cx="150" cy="150" r="120" fill="#F2C94C"/>
+  <circle cx="150" cy="150" r="100" fill="#E67E22"/>
+  <circle cx="150" cy="130" r="40" fill="#E9E1D6"/>
+  <circle cx="140" cy="125" r="5" fill="#2F2A25"/>
+  <circle cx="160" cy="125" r="5" fill="#2F2A25"/>
+  <ellipse cx="150" cy="140" rx="15" ry="8" fill="#2F2A25"/>
+  <rect x="120" y="170" width="60" height="80" fill="#B23A48" rx="5"/>
+  <text x="150" y="280" font-family="Arial" font-size="16" fill="#2F2A25" text-anchor="middle" font-weight="bold">Suresh Kumar</text>
+</svg>
+
